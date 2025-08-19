@@ -1,0 +1,111 @@
+.app {
+  padding: 30px;
+  display: flex;
+  gap: 20px
+}
+
+.app > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  border: 3px solid rgb(168, 168, 255);
+  border-radius: 8px;
+  padding: 20px;
+  background-color: rgb(44, 38, 92);
+  font-size: 40px;
+  font-family:'Courier New', Courier, monospace;
+  font-weight: 600;
+  box-shadow: 1px 1px 6px rgb(46, 46, 46);
+}
+
+.number {
+  background-color: rgb(231, 234, 248);
+  color: rgb(44, 38, 92);
+  padding: 0.5em 2.5em;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 2px solid rgb(146, 146, 146);
+}
+
+.number-error {
+  background-color: rgb(255, 186, 186);
+  color: rgb(187, 16, 16);
+  padding: 0.5em 2.5em;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 2px solid rgb(187, 16, 16);
+}
+
+.number-in-setting {
+  font-size: 26px;
+  background-color: rgb(231, 234, 248);
+  color: rgb(44, 38, 92);
+  padding: 0.5em 2.5em;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 2px solid rgb(146, 146, 146);
+  white-space: pre-wrap;
+  text-align: center;
+}
+
+.buttons{
+  display: flex;
+  gap: 7px;
+}
+
+.button {
+  border: none;
+  border-radius: 5px;
+  padding: 2px;
+  background-color: rgb(196, 196, 196);
+  color: rgb(44, 38, 92);
+  font-size: 30px;
+  font-family:'Courier New', Courier, monospace;
+  font-weight: 600;
+  box-shadow: 1px 1px 6px rgb(46, 46, 46);
+  cursor: pointer;
+}
+
+.button-disabled {
+  border: none;
+  border-radius: 5px;
+  padding: 2px;
+  background-color: rgb(90, 90, 90);
+  color: rgb(10, 14, 39);
+  font-size: 30px;
+  font-family:'Courier New', Courier, monospace;
+  font-weight: 600;
+  box-shadow: 1px 1px 6px rgb(46, 46, 46);
+  cursor: default;
+}
+
+
+.text-input-form {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.settings-text {
+  font-size: 20px;
+  color: white;
+}
+
+.number-input-area {
+  height: 2em;
+  width: 70px;
+  text-align: center;
+  border: 2px solid rgb(146, 146, 146);
+  border-radius: 3px;
+}
+
+.error-number-input-area {
+  height: 2em;
+  width: 70px;
+  text-align: center;
+  border: 2px solid rgb(187, 16, 16);
+  background-color: rgb(255, 186, 186);
+  color: rgb(187, 16, 16);
+  border-radius: 3px;
+}
