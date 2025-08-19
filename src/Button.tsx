@@ -1,5 +1,3 @@
-import { useState } from "react"
-
 type ButtonPropsType = {
     contentButton: string
     onClickHandler?: () => void   
