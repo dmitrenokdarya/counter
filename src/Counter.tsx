@@ -7,10 +7,11 @@ type CountPropsType = {
     maxNumber: number
     incCounter: () => void
     resetCounter?: () => void
+    settingOn: () => void
 }
 
 
-export function Counter({className, count, incCounter, resetCounter, startNumber, maxNumber}:CountPropsType) {
+export function Counter({className, count, incCounter, resetCounter, startNumber, maxNumber, settingOn}:CountPropsType) {
 
     return (
         <div>
@@ -20,7 +21,7 @@ export function Counter({className, count, incCounter, resetCounter, startNumber
             <div className='buttons'>
                 <Button contentButton='inc' onClickHandler={incCounter} isDisabled={count === maxNumber}/>
                 <Button contentButton='reset' onClickHandler={resetCounter} isDisabled={count === startNumber}/>
-                {/* <Button contentButton='set' onClickHandler={resetCounter}/> */}
+                <Button contentButton='set' onClickHandler={settingOn}/>
             </div>
         </div>
     )

@@ -7,18 +7,20 @@ type SettingsPropsType = {
     onChange: () => void
 }
 
-export const Settings = ({onClickHandler, className, onChange} : SettingsPropsType) => {
+export const Settings = ({ onClickHandler, className, onChange }: SettingsPropsType) => {
     return (
         <div>
             <div className="text-input-form">
                 <span className="settings-text">max value:</span>
-                <input type="number" className={className} id='maxValueInputId' onChange={onChange}/>
+                <input type="number" className={className} id='maxValueInputId' onChange={onChange} />
             </div>
             <div className="text-input-form">
                 <span className="settings-text">start value:</span>
-                <input type="number" className={className} id='startValueInputId' onChange={onChange}/>
+                <input type="number" className={className} id='startValueInputId' onChange={onChange} />
             </div>
-            <Button contentButton='set' onClickHandler={onClickHandler}/>
+            <div style={{display: 'flex', gap: '7px'}}>
+                <Button contentButton='set' onClickHandler={onClickHandler} />
+            </div>
         </div>
     )
 }
